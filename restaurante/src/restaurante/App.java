@@ -31,7 +31,8 @@ public class App {
 			case 3:
 				operaciones.actualizarTodo();
 				break;
-				
+			case 4:
+				operaciones.actualizarIndividual();
 			
 				
 				

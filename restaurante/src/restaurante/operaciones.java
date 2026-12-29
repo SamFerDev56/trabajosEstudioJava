@@ -54,6 +54,25 @@ public class operaciones {
 		System.out.println("Datos actualizados.");
 		
 	}
+	public static void actualizarIndividual() {
+		System.out.println("¿Qué desea cambiar?: 1)Mesas 2)Sillas 3)Manteles");
+		System.out.print("Opción: ");
+		int op = Input.NEntero();
+		switch (op) {
+		case 3:
+			System.out.print("Nuevo valor para MANTELES:");
+			Datos.setManteles(Input.NEntero());
+			break;
+		case 1:
+			System.out.print("Nuevo valor para MESAS:");
+			Datos.setMesas(Input.NEntero());
+			break;
+		case 2:
+			System.out.print("Nuevo valor para MANTELES:");
+			Datos.setSillas(Input.NEntero());
+			break;
+		}
+	}
 	
 	
 
