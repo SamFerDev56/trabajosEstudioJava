@@ -5,9 +5,9 @@ public class Input {
 	
 	public static int leerEnteroEnRango(String msg, int min, int max ) {
 		int x = 0;
-		int num = teclado.nextInt();
-		teclado.nextLine();
 		while (x==0) {
+			int num = teclado.nextInt();
+			teclado.nextLine();
 			if (num>=min && num <= max) {
 				x=1;
 				return num;
@@ -18,7 +18,24 @@ public class Input {
 		}
 		
 	}
+	public static double doubleMin (String msg, double min) {
+		int z = 0;
+		while (z==0) {
+			double num = teclado.nextDouble();
+			teclado.nextLine();
+			if (num>=min) {
+				z=1;
+				return num;
+			}
+			else {
+				System.out.println("msg");
+				
+			}
 	}
+	
+	
+}
+}
 
 	
 
