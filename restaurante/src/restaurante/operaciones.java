@@ -92,7 +92,21 @@ public class operaciones {
 		System.out.println("Incidencia registrada.");
 		
 	}
-	
+	public static void reestablecer () {
+		System.out.print("¿Seguro que desea reestablecer? (S/N):");
+		String fent = Input.Palabra();
+		if (fent.equalsIgnoreCase("s")&& fent != null) {
+			System.out.println("Inventario reestablecido a valores por defecto.");
+			Datos.setFecha("No hay fecha.");
+			Datos.setNota("No hay nota.");
+			Datos.setMesas(0);
+			Datos.setSillas(0);
+			Datos.setManteles(0);
+		}
+		else {
+			System.out.println("Campo mal relleno o operacion cancelada.");
+		}
 	
 
+}
 }

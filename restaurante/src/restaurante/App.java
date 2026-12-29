@@ -5,7 +5,8 @@ public class App {
 	public static void main(String[] args) {
 		int x = 69;
 		while (x != 0){
-			
+			System.out.println("Pulsa enter para continuar.");
+			Input.Palabra();
 			System.out.println("===INVENTARIO SALA - Sala Principal ===");
 			System.out.println("1. Ver el estado general.");
 			System.out.println("2. Realizar inventario. (Comparar y aplicar)");
@@ -21,6 +22,7 @@ public class App {
 			switch (option) {
 			case 0:
 				x=0;
+				System.out.println("Programa cerrado.");
 				break;
 			case 1:
 				operaciones.verEstado();
@@ -39,6 +41,9 @@ public class App {
 				break;
 			case 6:
 				operaciones.regIncidencias();
+				break;
+			case 7:
+				operaciones.reestablecer();
 				break;
 			}
 		
