@@ -28,6 +28,9 @@ public class App {
 			case 2:
 				operaciones.realizarInventario();
 				break;
+			case 3:
+				operaciones.actualizarTodo();
+				break;
 				
 			
 				

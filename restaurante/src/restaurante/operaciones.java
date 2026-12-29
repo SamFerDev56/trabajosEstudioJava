@@ -12,20 +12,47 @@ public class operaciones {
 		int mantelesActuales=Datos.getManteles();
 		
 		System.out.print("Conteo mesas: ");
-		Datos.setMesas(Input.NEntero());
-		int difMesas=Datos.getMesas()- mesasActuales;
+		int nMesas=(Input.NEntero());
+		int difMesas=nMesas- mesasActuales;
 		
 		System.out.print("Conteo sillas: ");
-		Datos.setSillas(Input.NEntero());
-		int difSillas= Datos.getSillas()-sillasActuales;
+		int nSillas=(Input.NEntero());
+		int difSillas= nSillas-sillasActuales;
 		
 		System.out.print("Conteo manteles: ");
-		Datos.setManteles(Input.NEntero());
-		int difManteles=  Datos.getManteles()- mantelesActuales;
+		int nManteles = (Input.NEntero());
+		int difManteles=  nManteles- mantelesActuales;
 		
 		System.out.println("Diferencia respecto a almacenasdo: ");
 		System.out.println("Mesas: "+difMesas+" Sillas: "+difSillas+" Manteles: "+difManteles+".");
 		System.out.println("¿Aplicar estos cambios? (S/N): ");
+		
+		String respuesta = Input.Palabra();
+		if (respuesta!= null && respuesta.equalsIgnoreCase("s")) {
+			Datos.setMesas(nMesas);
+			Datos.setSillas(nSillas);
+			Datos.setManteles(nManteles);
+			System.out.println("Introduce fecha/hora: (YYYY-MM-DD  HH:MM ");
+			Datos.setFecha(Input.Palabra());
+			System.out.println("Actualizado correctamente.");
+		}
+		else {
+			System.out.println("Campo vacío, incorrecto u operación cancelada.");
+		}
+	}
+	public static void actualizarTodo() {
+		System.out.println("NUEVOS VALORES (enteros>=0");
+		System.out.print("Mesas: ");
+		Datos.setMesas(Input.NEntero());
+		
+		System.out.print("Sillas: ");
+		Datos.setSillas(Input.NEntero());
+		
+		System.out.print("Manteles: ");
+		Datos.setManteles(Input.NEntero());
+		
+		System.out.println("Datos actualizados.");
+		
 	}
 	
 	
