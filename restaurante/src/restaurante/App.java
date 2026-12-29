@@ -33,10 +33,13 @@ public class App {
 				break;
 			case 4:
 				operaciones.actualizarIndividual();
-			
-				
-				
-			
+				break;
+			case 5:
+				operaciones.configMin();
+				break;
+			case 6:
+				operaciones.regIncidencias();
+				break;
 			}
 		
 		

@@ -68,10 +68,29 @@ public class operaciones {
 			Datos.setMesas(Input.NEntero());
 			break;
 		case 2:
-			System.out.print("Nuevo valor para MANTELES:");
+			System.out.print("Nuevo valor para SILLAS:");
 			Datos.setSillas(Input.NEntero());
 			break;
 		}
+	}
+	public static void configMin() {
+		System.out.print("Mínimo Mesas: ");
+		Config.setMinMesas(Input.NEntero());
+		
+		
+		System.out.print("Mínimo Mesas: ");
+		Config.setMinSillas(Input.NEntero());
+		
+		System.out.print("Mínimo Mesas: ");
+		Config.setMinManteles(Input.NEntero());
+		
+		System.out.println("Mínimos actualizados.");
+	}
+	public static void regIncidencias () {
+		System.out.println("Escriba una nota (vacío para borrar): ");
+		Datos.setNota(Input.Palabra());
+		System.out.println("Incidencia registrada.");
+		
 	}
 	
 	
